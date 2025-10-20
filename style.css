@@ -1,0 +1,73 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f0efef;
+  color: #333;
+}
+
+section {
+  padding: 40px 20px;
+  margin: 0 auto;
+  max-width: 1000px;
+}
+
+.intro {
+  background-color:  gray;
+  text-align: center;
+  width: 100%;
+}
+
+.programs ul {
+  list-style-type: square;
+  padding-left: 10px;
+}
+
+.faculty-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.faculty-member {
+  text-align: center;
+  width: 100px;
+}
+
+.faculty-member img {
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+}
+
+.admission form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  gap: 15px;
+}
+
+input, select, button {
+  padding: 10px;
+  font-size: 16px;
+}
+
+button {
+  background-color: white;
+  color: black;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: black;
+}
+footer{
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  height:100px;
+  background-color: black;
+  border:2px black;
+  color:white;
+}
